@@ -1,0 +1,7 @@
+{
+  "name": "E-Nota Municipal",
+  "description": "Plataforma avançada de emissão e gestão de NFS-e para prefeituras brasileiras, com suporte a padrões ABRASF e gestão fiscal completa.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
